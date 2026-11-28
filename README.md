@@ -14,6 +14,8 @@ Start with a working SPT 4.1.6 and Fika Core 2.4.6 setup. Everyone should use th
 
 ### Fika headless raids
 
+**Install Door Resync on both the headless raid host and every player's game client.** The headless host sends door states, and each player's plugin applies corrections locally. A separate machine running only the SPT backend needs no installation.
+
 1. Close all participating game clients. On the machine running the headless host, stop the headless client and its Fika Headless Manager.
 2. Extract the ZIP into the **headless SPT installation** containing `FikaHeadlessManager.exe`. Check for `BepInEx\plugins\DoorResync\DoorResync.dll` under that folder.
 3. Extract the same ZIP into **each player's regular SPT installation**, including the player who requests the raid. If one PC runs both a player and a headless client, install the ZIP in both game folders.
