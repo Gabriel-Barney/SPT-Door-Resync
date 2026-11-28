@@ -1,5 +1,8 @@
 # Fika Door Resync
 
+> **AI development disclosure**
+> OpenAI Codex helped write the plugin, its benchmark, and this documentation.
+
 A BepInEx plugin for **SPT 4.1.6 and Fika Core 2.4.6**. When an ordinary door stays open for one player and shut for another, the plugin uses the raid host’s state to correct the client. It supports player-hosted and Fika headless raids.
 
 ## Install
