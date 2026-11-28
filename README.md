@@ -4,11 +4,26 @@ A BepInEx plugin for **SPT 4.1.6 and Fika Core 2.4.6**. When an ordinary door st
 
 ## Install
 
-1. Download **DoorResync-0.4.2.zip** from the [0.4.2 release](https://github.com/Gabriel-Barney/SPT-Door-Dsync/releases/tag/v0.4.2).
-2. Close the game and headless client. Extract the ZIP into each player’s SPT installation and, if used, the separate headless installation.
-3. Verify that each installation contains `BepInEx/plugins/DoorResync/DoorResync.dll`. A backend-only SPT server requires no plugin.
+Start with a working SPT 4.1.6 and Fika Core 2.4.6 setup. Everyone should use the same [DoorResync-0.4.2.zip](https://github.com/Gabriel-Barney/SPT-Door-Dsync/releases/download/v0.4.2/DoorResync-0.4.2.zip). The ZIP already contains the `BepInEx` folder. Extract it at the top level of each game installation so it merges with the existing `BepInEx` folder. A machine running only the SPT backend requires no plugin.
 
-To uninstall, close the game and remove that DLL from each installation.
+### Player-hosted Fika raids
+
+1. The player hosting the raid and every player joining it should close their game.
+2. On each player's PC, extract the ZIP into the SPT folder containing `EscapeFromTarkov.exe`. For example, if the host plays from `D:\Games\SPT`, the installed file should be `D:\Games\SPT\BepInEx\plugins\DoorResync\DoorResync.dll`.
+3. Check that same relative DLL path on each joining player's PC. Start Fika normally, then host or join the raid.
+
+### Fika headless raids
+
+1. Close all participating game clients. On the machine running the headless host, stop the headless client and its Fika Headless Manager.
+2. Extract the ZIP into the **headless SPT installation** containing `FikaHeadlessManager.exe`. Check for `BepInEx\plugins\DoorResync\DoorResync.dll` under that folder.
+3. Extract the same ZIP into **each player's regular SPT installation**, including the player who requests the raid. If one PC runs both a player and a headless client, install the ZIP in both game folders.
+4. Start your Fika setup normally, start the headless manager, then select **Use Headless Host** when hosting the raid.
+
+### Verify or remove the plugin
+
+After startup, open `BepInEx\LogOutput.log` in each participating installation and search for `Fika Door Resync` in the BepInEx loading messages. For a headless raid, check the headless installation's log as well as the player logs.
+
+To uninstall, close the affected clients and remove `BepInEx\plugins\DoorResync\DoorResync.dll` from each installation.
 
 ## Which doors qualify
 
